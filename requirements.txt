@@ -1,3 +1,2 @@
-requirements_content = """streamlit
+streamlit
 matplotlib
-
